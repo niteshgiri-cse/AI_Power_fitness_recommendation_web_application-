@@ -1,0 +1,116 @@
+
+# ==============================
+# OS Generated Files
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# IDE - IntelliJ / Eclipse / VS Code
+# ==============================
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.vscode/
+*.swp
+*.swo
+
+# ==============================
+# Java / Maven / Gradle
+# ==============================
+target/
+build/
+out/
+.gradle/
+.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+*.ear
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+log/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==============================
+# Environment & Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-dev.properties
+application-dev.yml
+application-prod.properties
+application-prod.yml
+secrets/
+*.pem
+*.key
+*.p12
+*.jks
+
+# ==============================
+# Node.js / React
+# ==============================
+node_modules/
+dist/
+.next/
+.nuxt/
+.cache/
+.parcel-cache/
+coverage/
+.npm/
+.eslintcache
+*.tsbuildinfo
+
+# ==============================
+# React Native / Expo (if applicable)
+# ==============================
+.expo/
+web-build/
+android/.gradle/
+ios/Pods/
+
+# ==============================
+# Docker
+# ==============================
+.docker/
+docker-compose.override.yml
+
+# ==============================
+# Test Reports
+# ==============================
+surefire-reports/
+failsafe-reports/
+test-results/
+.nyc_output/
+
+# ==============================
+# Temporary / Backup Files
+# ==============================
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*~
+*.swp
+
+# ==============================
+# Database Files / Dumps
+# ==============================
+*.sql.gz
+*.sqlite
+*.db
