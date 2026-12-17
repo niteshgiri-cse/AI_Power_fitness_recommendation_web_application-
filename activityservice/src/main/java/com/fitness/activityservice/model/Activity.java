@@ -18,7 +18,7 @@ import java.util.Map;
 @Builder
 @AllArgsConstructor
 @NoArgsConstructor
-public class Active {
+public class Activity {
     @Id
     private String id;
     private String userId;
