@@ -7,6 +7,8 @@ import com.fitness.userservice.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
+import java.util.Optional;
+
 @Service
 @RequiredArgsConstructor
 public class UserService {
@@ -35,5 +37,20 @@ public class UserService {
        return userResponse;
     }
 
+    public UserResponse getUserProfile(String userId) {
+        User res=userRepository.findById(userId)
+                .orElseThrow(()->new RuntimeException("user not found"));
+
+        UserResponse userResponse=new UserResponse();
+        userResponse.setId(res.getId());
+        userResponse.setFirstName(res.getFirstName());
+        userResponse.setEmail(res.getEmail());
+        userResponse.setLastName(res.getLastName());
+        userResponse.setPassword(res.getPassword());
+        userResponse.setCreatedAt(res.getCreatedAt());
+        userResponse.setUpdatedAt(res.getUpdatedAt());
+        return userResponse;
+
+    }
 }
 
