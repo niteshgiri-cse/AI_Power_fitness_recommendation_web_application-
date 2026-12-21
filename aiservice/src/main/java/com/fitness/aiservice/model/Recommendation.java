@@ -18,8 +18,9 @@ public class Recommendation {
     private String activityId;
     private String userId;
     private String recommendation;
-    private List<String> improvement;
+    private List<String> improvements;
     private List<String> suggestions;
+    private String activityType;
     private List<String> safety;
     @CreatedDate
     private LocalDateTime createdAt;

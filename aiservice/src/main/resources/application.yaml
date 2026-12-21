@@ -43,5 +43,6 @@ server:
 
 gemini:
   api:
-    url: ${GEMINI_URL}
-    key: ${GEMINI_KEY}
+    url: ${GEMINI_URL:https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent}
+    key: ${GEMINI_KEY:AQ.Ab8RN6K4aJM0Ur-jLKa2fc0ZNMLlI9SuMvBoqcM6CQiPY9IvLg}
+
